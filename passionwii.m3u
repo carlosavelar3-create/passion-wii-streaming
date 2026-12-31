@@ -1,10 +1,4 @@
-#EXTM3U
-#EXTINF:-1,YouTube - Buscador
-http://riitube.rc24.xyz/wiimc/?q=
-#EXTINF:-1,YouTube - Mas Popular
-http://riitube.rc24.xyz/wiimc/
-#EXTINF:-1,YouTube - Tendencias
-http://riitube.rc24.xyz/wiimc/?trending=1
+
 #EXTINF:-1,Streaming General
 http://passionstreamingwii.myartsonline.com/Passion%20Wii%20Streaming
 #EXTINF:-1,Streaming Zona Kids
